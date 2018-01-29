@@ -1,4 +1,4 @@
-#Welcome to the wiki page of data visualization challenges! :sparkles: :boom:
+# Welcome to the wiki page of data visualization challenges! :sparkles: :boom:
 
 1. Datasets generously shared with us by the Bay Area d3 User Group: https://docs.google.com/spreadsheets/d/172GbgEQFS2qL5hdiUF0S_hrKiQtTcOvpH9YUutb0kuY/edit#gid=0
 
