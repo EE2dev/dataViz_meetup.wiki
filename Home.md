@@ -12,6 +12,6 @@
 
 6. Curated collection of public datasets: https://github.com/awesomedata/awesome-public-datasets
 
-7. https://www.kdnuggets.com/datasets/index.html
+7. Datasets from kdnuggets: https://www.kdnuggets.com/datasets/index.html
 
 ... feel free to add more datasets!
