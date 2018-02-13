@@ -10,4 +10,8 @@
 
 5. Five thirty eight: https://data.fivethirtyeight.com/
 
+6. Curated collection of public datasets: https://github.com/awesomedata/awesome-public-datasets
+
+7. https://www.kdnuggets.com/datasets/index.html
+
 ... feel free to add more datasets!
