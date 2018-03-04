@@ -14,4 +14,11 @@
 
 7. Datasets from kdnuggets: https://www.kdnuggets.com/datasets/index.html
 
+8. Open data portal run by Open Knowledge Foundation Deutschland: https://offenedaten.de/
+
+9. Data/Projects related to Munich:
+* https://github.com/codeformunich
+* https://www.opengov-muenchen.de/
+* https://github.com/codeformunich
+
 ... feel free to add more datasets!
