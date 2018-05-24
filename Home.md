@@ -21,4 +21,8 @@
 * https://www.opengov-muenchen.de/
 * https://github.com/codeformunich
 
+10. Public APIs curated by Toddmotto: https://github.com/toddmotto/public-apis
+
+11. Data is plural by Jeremy Singer-Vine: https://tinyletter.com/data-is-plural
+
 ... feel free to add more datasets!
