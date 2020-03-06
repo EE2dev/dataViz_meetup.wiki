@@ -25,4 +25,6 @@
 
 11. Data is plural by Jeremy Singer-Vine: https://tinyletter.com/data-is-plural
 
+12. Data from open data day 2020 in Munich: https://yourpart.eu/p/Hackathon2020
+
 ... feel free to add more datasets!
