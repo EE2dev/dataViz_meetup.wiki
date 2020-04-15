@@ -25,6 +25,28 @@
 
 11. Data is plural by Jeremy Singer-Vine: https://tinyletter.com/data-is-plural
 
-12. Data from open data day 2020 in Munich: https://yourpart.eu/p/Hackathon2020
+12. Data from open data day 2020 in Munich:
+* https://www.opengov-muenchen.de/
+* Einführung Raddauerzählstellen in München: https://www.opengov-muenchen.de/pages/raddauerzaehlstellen
+* Webseite der Fahrradinitiative Radlhauptstadt: https://radlhauptstadt.muenchen.de/infrastruktur/radverkehrsdaten/
+* Derzeit im Open Data Portal München verfügbar: Daten 2017 bis Januar 2020: https://www.opengov-muenchen.de/dataset?tags=Raddauerzählstellen
+* Echtzeitdaten: http://verkehrsdaten.info/MunichSiteMap.htm
+* Fahrradläden bzw. Werkstätten in München- Datengrundlage: https://www.muenchen.de/branchenbuch
+* Radlroutenplaner: https://www.muenchen.de/verkehr/elektronische-auskunft/fahrrad-routenplaner.html
+* Andere Fahrrad-Daten-Projekte München: https://codeformunich.github.io/radlquartier/
+* Andere Fahrrad-Daten-Projekte München: https://codefor.de/projekte/2016-10-11-mvg-rad-citybikes.html
+* Andere Fahrrad-Daten-Projekte München: http://radroutenplaner.muenchen.de
+* Immissionmessungen: https://www.muenchen.de/rathaus/Stadtverwaltung/Referat-fuer-Gesundheit-und-Umwelt/Luft_und_Strahlung/Stickstoffdioxidmessungen.html
+* Immissionmessungen: https://www.lfu.bayern.de/luft/immissionsmessungen/messwerte/index.htm
+* Open Data Portal ÖPNV: https://www.opendata-oepnv.de/ht/de/willkommen
+* Open Data Portal ÖPNV: https://www.opendata-oepnv.de/ht/de/organisation/verkehrsverbuende/mvv/startseite
+* Deutsche Bahn: https://data.deutschebahn.com/dataset?groups=datasets
+* Feinstaubdaten: https://luftdaten.info/
+* Feinstaubdaten: https://github.com/opendata-stuttgart/feinstaub-api
+* Feinstaubdaten: http://deutschland.maps.luftdaten.info/#13/48.1463/11.4758
+* Wetter & Klimadaten; ftp://ftp-cdc.dwd.de/pub/CDC/
+* Datenportal der Open Knowledge Foundation: https://offenedaten.de/
+* Ideen zur Inspiration und bereits vorhandene Lösungen zum Weiterentwickeln: http://datenwaben.de/index.html?city=berlin&page=cards
+* Ideen zur Inspiration und bereits vorhandene Lösungen zum Weiterentwickeln: https://rettedeinennahverkehr.de/
 
 ... feel free to add more datasets!
