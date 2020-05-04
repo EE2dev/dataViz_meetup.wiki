@@ -49,4 +49,7 @@
 * Ideen zur Inspiration und bereits vorhandene Lösungen zum Weiterentwickeln: http://datenwaben.de/index.html?city=berlin&page=cards
 * Ideen zur Inspiration und bereits vorhandene Lösungen zum Weiterentwickeln: https://rettedeinennahverkehr.de/
 
+13. Administrative borders of Germany in GeoJSON format in different quality levels.
+https://github.com/isellsoap/deutschlandGeoJSON
+
 ... feel free to add more datasets!
