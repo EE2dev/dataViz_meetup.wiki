@@ -52,4 +52,6 @@
 13. Administrative borders of Germany in GeoJSON format in different quality levels.
 https://github.com/isellsoap/deutschlandGeoJSON
 
+14. https://www.statistikportal.de/de/corona
+
 ... feel free to add more datasets!
