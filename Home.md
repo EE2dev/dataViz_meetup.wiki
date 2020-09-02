@@ -54,4 +54,9 @@ https://github.com/isellsoap/deutschlandGeoJSON
 
 14. https://www.statistikportal.de/de/corona
 
+15. Urban Centre Database
+* https://ghsl.jrc.ec.europa.eu/ucdb2018visual.php#
+* Atlas of the Human Planet 2018: https://ec.europa.eu/jrc/en/publication/eur-scientific-and-technical-research-reports/atlas-human-planet-2018
+* Data description: https://publications.jrc.ec.europa.eu/repository/handle/JRC115586
+
 ... feel free to add more datasets!
