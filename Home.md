@@ -59,4 +59,6 @@ https://github.com/isellsoap/deutschlandGeoJSON
 * Atlas of the Human Planet 2018: https://ec.europa.eu/jrc/en/publication/eur-scientific-and-technical-research-reports/atlas-human-planet-2018
 * Data description: https://publications.jrc.ec.europa.eu/repository/handle/JRC115586
 
+16. https://ourworldindata.org/
+
 ... feel free to add more datasets!
