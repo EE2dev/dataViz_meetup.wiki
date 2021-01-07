@@ -23,7 +23,7 @@
 
 10. Public APIs curated by Toddmotto: https://github.com/toddmotto/public-apis
 
-11. Data is plural by Jeremy Singer-Vine: https://tinyletter.com/data-is-plural
+11. Data is plural by Jeremy Singer-Vine: https://tinyletter.com/data-is-plural, best searchable through: https://dataset-finder.netlify.app/
 
 12. Data from open data day 2020 in Munich:
 * https://www.opengov-muenchen.de/
