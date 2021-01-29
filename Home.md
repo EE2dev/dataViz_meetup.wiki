@@ -59,6 +59,19 @@ https://github.com/isellsoap/deutschlandGeoJSON
 * Atlas of the Human Planet 2018: https://ec.europa.eu/jrc/en/publication/eur-scientific-and-technical-research-reports/atlas-human-planet-2018
 * Data description: https://publications.jrc.ec.europa.eu/repository/handle/JRC115586
 
-16. https://ourworldindata.org/
+16. 
+
+17. Our world in data: 
+* https://dataset-finder.netlify.app/
+* https://ourworldindata.org/
+
+18. German companies
+* https://okfn.de/en/
+* https://okfn.de/blog/2019/02/finally-open-company-data/
+* https://opencorporates.com/
+* https://blog.opencorporates.com/2019/02/06/german-company-data-now-available-for-download-via-open-knowledge-deutschland/
+* https://offeneregister.de/
+* https://offeneregister.de/daten/
+* https://joachim-gassen.github.io/2019/02/where-the-german-companies-are/
 
 ... feel free to add more datasets!
