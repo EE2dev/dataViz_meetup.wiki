@@ -74,4 +74,8 @@ https://github.com/isellsoap/deutschlandGeoJSON
 * https://offeneregister.de/daten/
 * https://joachim-gassen.github.io/2019/02/where-the-german-companies-are/
 
+19. German maps
+* https://github.com/isellsoap/deutschlandGeoJSON
+* https://observablehq.com/@sto3psl/map-of-germany-in-d3-js
+
 ... feel free to add more datasets!
