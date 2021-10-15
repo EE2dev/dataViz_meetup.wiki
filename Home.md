@@ -50,7 +50,8 @@
 * Ideen zur Inspiration und bereits vorhandene Lösungen zum Weiterentwickeln: https://rettedeinennahverkehr.de/
 
 13. Administrative borders of Germany in GeoJSON format in different quality levels.
-https://github.com/isellsoap/deutschlandGeoJSON
+* https://github.com/isellsoap/deutschlandGeoJSON
+* https://observablehq.com/@sto3psl/map-of-germany-in-d3-js
 
 14. https://www.statistikportal.de/de/corona
 
@@ -74,8 +75,5 @@ https://github.com/isellsoap/deutschlandGeoJSON
 * https://offeneregister.de/daten/
 * https://joachim-gassen.github.io/2019/02/where-the-german-companies-are/
 
-19. German maps
-* https://github.com/isellsoap/deutschlandGeoJSON
-* https://observablehq.com/@sto3psl/map-of-germany-in-d3-js
 
 ... feel free to add more datasets!
