@@ -75,5 +75,9 @@
 * https://offeneregister.de/daten/
 * https://joachim-gassen.github.io/2019/02/where-the-german-companies-are/
 
+19. Free SVG icons 
+* https://feathericons.com/
+* https://observablehq.com/@saneef/feather-icons
+
 
 ... feel free to add more datasets!
