@@ -79,5 +79,10 @@
 * https://feathericons.com/
 * https://observablehq.com/@saneef/feather-icons
 
+20. Font awesome
+https://fontawesome.com/
+
+21. Twemoji
+https://github.com/twitter/twemoji
 
 ... feel free to add more datasets!
